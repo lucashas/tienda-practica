@@ -1,0 +1,7 @@
+# Ignorar archivos pesados y sensibles
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-config.php
+node_modules/
+vendor/
